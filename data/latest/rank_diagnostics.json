@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:13:13",
+  "generated_at": "2026-11-30T04:48:09",
   "method_note": "Diagnostics are used to audit the hand-designed presence-led meta formula; they do not automatically optimize production weights.",
   "long_term_plan": "patch_buff_nerf_history_based_regression",
   "formula": {
@@ -9,82 +9,82 @@
   },
   "data_summary": {
     "latest_rows": 15065,
-    "weekly_rows": 328654,
-    "weekly_snapshots": 24
+    "weekly_rows": 343719,
+    "weekly_snapshots": 25
   },
   "correlation_matrix": {
     "win_rate_z": {
       "win_rate_z": 1.0,
-      "persistence_score": 0.7692644575897928,
-      "presence_score": 0.2962431880902303,
-      "performance_score": 0.8704530375899546,
-      "pick_rate_z": 0.2415451133663093,
-      "ban_rate_z": 0.24091383952660167,
-      "total_score": 0.6986338245331561
+      "persistence_score": 0.7763422995559268,
+      "presence_score": 0.29923926433284254,
+      "performance_score": 0.8724929143476202,
+      "pick_rate_z": 0.244354939877341,
+      "ban_rate_z": 0.24322065125927275,
+      "total_score": 0.6968298472330597
     },
     "persistence_score": {
-      "win_rate_z": 0.7692644575897928,
+      "win_rate_z": 0.7763422995559268,
       "persistence_score": 1.0,
-      "presence_score": 0.30001969003017137,
-      "performance_score": 0.739371675800443,
-      "pick_rate_z": 0.2359556057537233,
-      "ban_rate_z": 0.2507954350765815,
-      "total_score": 0.6397093866189796
+      "presence_score": 0.30210716659670983,
+      "performance_score": 0.7445734231738684,
+      "pick_rate_z": 0.2383135467073876,
+      "ban_rate_z": 0.25225362292069553,
+      "total_score": 0.638759599691298
     },
     "presence_score": {
-      "win_rate_z": 0.2962431880902303,
-      "persistence_score": 0.30001969003017137,
+      "win_rate_z": 0.29923926433284254,
+      "persistence_score": 0.30210716659670983,
       "presence_score": 1.0,
-      "performance_score": 0.32863363921255495,
-      "pick_rate_z": 0.7040898616216807,
-      "ban_rate_z": 0.8366016440578922,
-      "total_score": 0.7669090091110379
+      "performance_score": 0.33114114788165616,
+      "pick_rate_z": 0.706218890695612,
+      "ban_rate_z": 0.8374397313768873,
+      "total_score": 0.7737436837255125
     },
     "performance_score": {
-      "win_rate_z": 0.8704530375899546,
-      "persistence_score": 0.739371675800443,
-      "presence_score": 0.32863363921255495,
+      "win_rate_z": 0.8724929143476202,
+      "persistence_score": 0.7445734231738684,
+      "presence_score": 0.33114114788165616,
       "performance_score": 1.0,
-      "pick_rate_z": 0.2332037765460396,
-      "ban_rate_z": 0.3072021103775221,
-      "total_score": 0.7333890244686886
+      "pick_rate_z": 0.23603795957309648,
+      "ban_rate_z": 0.3087461322481572,
+      "total_score": 0.7322746469023214
     },
     "pick_rate_z": {
-      "win_rate_z": 0.2415451133663093,
-      "persistence_score": 0.2359556057537233,
-      "presence_score": 0.7040898616216807,
-      "performance_score": 0.2332037765460396,
+      "win_rate_z": 0.244354939877341,
+      "persistence_score": 0.2383135467073876,
+      "presence_score": 0.706218890695612,
+      "performance_score": 0.23603795957309648,
       "pick_rate_z": 1.0,
-      "ban_rate_z": 0.2957917298864763,
-      "total_score": 0.5563169270360534
+      "ban_rate_z": 0.2991385645103603,
+      "total_score": 0.562500745673565
     },
     "ban_rate_z": {
-      "win_rate_z": 0.24091383952660167,
-      "persistence_score": 0.2507954350765815,
-      "presence_score": 0.8366016440578922,
-      "performance_score": 0.3072021103775221,
-      "pick_rate_z": 0.2957917298864763,
+      "win_rate_z": 0.24322065125927275,
+      "persistence_score": 0.25225362292069553,
+      "presence_score": 0.8374397313768873,
+      "performance_score": 0.3087461322481572,
+      "pick_rate_z": 0.2991385645103603,
       "ban_rate_z": 1.0,
-      "total_score": 0.6516744746825881
+      "total_score": 0.6579472603907772
     },
     "total_score": {
-      "win_rate_z": 0.6986338245331561,
-      "persistence_score": 0.6397093866189796,
-      "presence_score": 0.7669090091110379,
-      "performance_score": 0.7333890244686886,
-      "pick_rate_z": 0.5563169270360534,
-      "ban_rate_z": 0.6516744746825881,
+      "win_rate_z": 0.6968298472330597,
+      "persistence_score": 0.638759599691298,
+      "presence_score": 0.7737436837255125,
+      "performance_score": 0.7322746469023214,
+      "pick_rate_z": 0.562500745673565,
+      "ban_rate_z": 0.6579472603907772,
       "total_score": 1.0
     }
   },
   "variance": {
-    "win_rate_z": 0.9406516903846914,
-    "persistence_score": 0.8025495610997189,
-    "presence_score": 0.9430980395736537,
-    "performance_score": 0.9430980395736537,
-    "pick_rate_z": 0.9407703565766934,
-    "ban_rate_z": 0.9400066331358606,
-    "total_score": 0.6988473455820099
+    "win_rate_z": 0.9408177633990655,
+    "persistence_score": 0.8039391125098976,
+    "presence_score": 0.9431568902414188,
+    "performance_score": 0.9431568902414188,
+    "pick_rate_z": 0.9409312285070901,
+    "ban_rate_z": 0.9402009787092908,
+    "total_score": 0.6980433888988431
   },
   "overheat_monitor": {
     "available": true,
@@ -98,43 +98,43 @@
   },
   "walk_forward": {
     "available": true,
-    "rows": 313309,
-    "weekly_snapshots": 24,
+    "rows": 328374,
+    "weekly_snapshots": 25,
     "targets": {
       "next_week_win_rate_z": {
         "correlation_to_target": {
-          "presence_led_meta_score": 0.5129958527943906,
-          "presence_only": 0.2748620767666396,
-          "shrunk_win_only": 0.7100286911309805,
-          "win_rate_only": 0.7305356267796368,
-          "persistence_only": 0.6224921652798524,
-          "legacy_win_centric_score": 0.7388894315014017
+          "presence_led_meta_score": 0.518913174827215,
+          "presence_only": 0.2786732974120093,
+          "shrunk_win_only": 0.7179438348678163,
+          "win_rate_only": 0.740207550410485,
+          "persistence_only": 0.6316265367767138,
+          "legacy_win_centric_score": 0.7480769037580897
         },
         "top_quartile_precision": {
-          "presence_led_meta_score": 0.5110644571343262,
-          "presence_only": 0.37272048669428587,
-          "shrunk_win_only": 0.7166013510991677,
-          "win_rate_only": 0.7137759862650692,
-          "persistence_only": 0.6179505841077894,
-          "legacy_win_centric_score": 0.7181745231963572
+          "presence_led_meta_score": 0.5110433713032783,
+          "presence_only": 0.3729085334331604,
+          "shrunk_win_only": 0.7221830044387401,
+          "win_rate_only": 0.7208103820168636,
+          "persistence_only": 0.623909478225217,
+          "legacy_win_centric_score": 0.7246296593400716
         }
       },
       "next_week_presence_z": {
         "correlation_to_target": {
-          "presence_led_meta_score": 0.8897414696195967,
-          "presence_only": 0.9682386657721201,
-          "shrunk_win_only": 0.31939572404651967,
-          "win_rate_only": 0.2843433326629237,
-          "persistence_only": 0.2882236314842548,
-          "legacy_win_centric_score": 0.3367632342803137
+          "presence_led_meta_score": 0.8913780475197057,
+          "presence_only": 0.9695857889868726,
+          "shrunk_win_only": 0.32232662603754064,
+          "win_rate_only": 0.28721424250808236,
+          "persistence_only": 0.2905584125228436,
+          "legacy_win_centric_score": 0.3392861011163746
         },
         "top_quartile_precision": {
-          "presence_led_meta_score": 0.8576005224367944,
-          "presence_only": 0.9594700998227447,
-          "shrunk_win_only": 0.45506297229219145,
-          "win_rate_only": 0.38398358055788784,
-          "persistence_only": 0.39072394812948974,
-          "legacy_win_centric_score": 0.43054202817427
+          "presence_led_meta_score": 0.8595194809824261,
+          "presence_only": 0.9609631768438314,
+          "shrunk_win_only": 0.4529061062987916,
+          "win_rate_only": 0.3827888282893095,
+          "persistence_only": 0.38960717213845225,
+          "legacy_win_centric_score": 0.42968488218728834
         }
       }
     }
