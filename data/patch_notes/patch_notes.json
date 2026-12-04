@@ -627,7 +627,7 @@
     "has_hero_updates": true,
     "patch_category": "hero_balance",
     "created_at": "2026-11-06T03:59:48",
-    "updated_at": "2026-12-03T22:36:24"
+    "updated_at": "2026-12-04T11:54:37"
   },
   {
     "id": "patch-2026-11-16",
@@ -647,5 +647,26 @@
     "patch_category": "general",
     "created_at": "2026-11-17T05:31:47",
     "updated_at": "2026-12-03T22:36:24"
+  },
+  {
+    "id": "patch-2026-12-03",
+    "patch_version": "2026-12-03",
+    "title": "Overwatch Retail Patch Notes – December 3, 2026",
+    "patch_date": "2026-12-03",
+    "source_url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/live/2026/12/#patch-2026-12-03",
+    "summary": "Hotfix Update · This is a hotfix update. Replay codes from the November 3 patch are still available. · Map Voting",
+    "summary_items": [
+      "Hotfix Update",
+      "This is a hotfix update. Replay codes from the November 3 patch are still available.",
+      "Map Voting",
+      "We previously introduced a change to map voting which deprioritized maps which no one voted for in previous matches (April 14, 2026). This change has been reverted, as we believe this feature proved to be too strong and didn’t help players experience a variety of maps.",
+      "Increased required margin for a Landslide map selection from 6 to 7 votes.",
+      "Developer Comments: We’ve heard from many of you that you feel that Map Voting has had too much of an impact on the variety of maps that you end up playing. These changes are aimed at giving less-voted maps more opportunities to be played. We still want to retain the player choice that Map Voting offers, but reduce cases where it felt like the system was preventing some maps from ever being played."
+    ],
+    "affected_heroes": [],
+    "has_hero_updates": false,
+    "patch_category": "general",
+    "created_at": "2026-12-04T11:54:36",
+    "updated_at": "2026-12-04T11:54:37"
   }
 ]

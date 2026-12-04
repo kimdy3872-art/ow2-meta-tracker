@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:33:23",
+  "generated_at": "2026-12-04T11:52:10",
   "method_note": "Diagnostics are used to audit the hand-designed presence-led meta formula; they do not automatically optimize production weights.",
   "long_term_plan": "patch_buff_nerf_history_based_regression",
   "formula": {
@@ -88,11 +88,11 @@
   },
   "overheat_monitor": {
     "available": true,
-    "s_a_rows": 4592,
-    "s_a_perf_negative_share": 0.19076655052264807,
-    "shuffled_baseline_share": 0.29775849612235733,
-    "alert_line": 0.28633661644788627,
-    "validation_gap": 0.10699194559970926,
+    "s_a_rows": 4591,
+    "s_a_perf_negative_share": 0.19255064256153342,
+    "shuffled_baseline_share": 0.2975117473128694,
+    "alert_line": 0.28682398084529975,
+    "validation_gap": 0.10496110475133597,
     "alert": false,
     "note": "s_a_perf_negative_share: S/A 중 성능 z<0 비율. shuffled_baseline_share: 비교군 안에서 성능 점수를 섞어 존재감과의 관계를 끊었을 때 같은 비율(1000회 평균). validation_gap: 성능 검증이 걸러내는 몫(기준선 - 실제). alert: 실제 값이 alert_line(섞기 하위 2.5%)을 넘어 랭크가 사실상 존재감만으로 정해지는 상태. 켜지면 META_PRESENCE_WEIGHT 하향을 검토한다. PRESENCE_BAN_WEIGHT 하향은 이 값을 오히려 늘린다."
   },
@@ -146,41 +146,41 @@
         "presence_weight": 0.55,
         "performance_weight": 0.45,
         "presence_ban_weight": 0.5,
-        "rank_change_rate": 0.1413779370768618,
-        "avg_abs_rank_delta": 0.1413779370768618,
-        "s_membership_change_rate": 0.02781096508695075
+        "rank_change_rate": 0.14230718173370502,
+        "avg_abs_rank_delta": 0.14230718173370502,
+        "s_membership_change_rate": 0.027014469666799417
       },
       {
         "presence_weight": 0.55,
         "performance_weight": 0.45,
         "presence_ban_weight": 0.75,
-        "rank_change_rate": 0.11369972122660295,
-        "avg_abs_rank_delta": 0.11369972122660295,
-        "s_membership_change_rate": 0.018717642373556352
+        "rank_change_rate": 0.11555821054028939,
+        "avg_abs_rank_delta": 0.11555821054028939,
+        "s_membership_change_rate": 0.018651267755210407
       },
       {
         "presence_weight": 0.55,
         "performance_weight": 0.45,
         "presence_ban_weight": 1.0,
-        "rank_change_rate": 0.10460639851320855,
-        "avg_abs_rank_delta": 0.10460639851320855,
-        "s_membership_change_rate": 0.01559803531129696
+        "rank_change_rate": 0.10686313553697066,
+        "avg_abs_rank_delta": 0.10686313553697066,
+        "s_membership_change_rate": 0.01546528607460507
       },
       {
         "presence_weight": 0.65,
         "performance_weight": 0.35,
         "presence_ban_weight": 0.5,
-        "rank_change_rate": 0.10181866454267888,
-        "avg_abs_rank_delta": 0.10181866454267888,
-        "s_membership_change_rate": 0.026881720430107527
+        "rank_change_rate": 0.102880658436214,
+        "avg_abs_rank_delta": 0.102880658436214,
+        "s_membership_change_rate": 0.026217974246648082
       },
       {
         "presence_weight": 0.65,
         "performance_weight": 0.35,
         "presence_ban_weight": 0.75,
-        "rank_change_rate": 0.040090269480950486,
-        "avg_abs_rank_delta": 0.040090269480950486,
-        "s_membership_change_rate": 0.011350059737156512
+        "rank_change_rate": 0.04148413646621532,
+        "avg_abs_rank_delta": 0.04148413646621532,
+        "s_membership_change_rate": 0.011748307447232178
       },
       {
         "presence_weight": 0.65,
@@ -194,33 +194,33 @@
         "presence_weight": 0.75,
         "performance_weight": 0.25,
         "presence_ban_weight": 0.5,
-        "rank_change_rate": 0.16845878136200718,
-        "avg_abs_rank_delta": 0.16845878136200718,
-        "s_membership_change_rate": 0.03929377406079915
+        "rank_change_rate": 0.16679941590335856,
+        "avg_abs_rank_delta": 0.16679941590335856,
+        "s_membership_change_rate": 0.038895526350723485
       },
       {
         "presence_weight": 0.75,
         "performance_weight": 0.25,
         "presence_ban_weight": 0.75,
-        "rank_change_rate": 0.12657639718571617,
-        "avg_abs_rank_delta": 0.12657639718571617,
-        "s_membership_change_rate": 0.023297491039426525
+        "rank_change_rate": 0.1263108987123324,
+        "avg_abs_rank_delta": 0.1263108987123324,
+        "s_membership_change_rate": 0.02429311031461569
       },
       {
         "presence_weight": 0.75,
         "performance_weight": 0.25,
         "presence_ban_weight": 1.0,
-        "rank_change_rate": 0.11522633744855967,
-        "avg_abs_rank_delta": 0.11522633744855967,
-        "s_membership_change_rate": 0.018916766228594187
+        "rank_change_rate": 0.11217310500464622,
+        "avg_abs_rank_delta": 0.11217310500464622,
+        "s_membership_change_rate": 0.019182264701977963
       }
     ],
     "summary": {
       "variant_count": 9,
-      "avg_rank_change_rate": 0.1013171674262873,
-      "max_rank_change_rate": 0.16845878136200718,
-      "avg_s_membership_change_rate": 0.020207383807543104,
-      "max_s_membership_change_rate": 0.03929377406079915
+      "avg_rank_change_rate": 0.10159741581485905,
+      "max_rank_change_rate": 0.16679941590335856,
+      "avg_s_membership_change_rate": 0.020163134061979143,
+      "max_s_membership_change_rate": 0.038895526350723485
     }
   },
   "sample_size": {
@@ -230,35 +230,35 @@
       "thin": 300
     },
     "tier_all_maps_neff": {
-      "Bronze": 20855.992412511452,
-      "Diamond": 29689.745644605937,
-      "Emerald": 108230.56297227881,
-      "Gold": 153235.5810787776,
-      "Grandmaster": 4344.062607564547,
-      "Master": 12839.917998368166,
-      "Platinum": 265664.3898245249,
-      "Silver": 73550.56972040457
+      "Bronze": 20470.00569171251,
+      "Diamond": 29917.352937905955,
+      "Emerald": 110685.40835998392,
+      "Gold": 150462.0863986187,
+      "Grandmaster": 4351.7880560589565,
+      "Master": 12835.59133378003,
+      "Platinum": 269832.3255112901,
+      "Silver": 75677.41168228147
     },
     "combos": 270,
     "low_combos": 0,
     "thin_combos": 2,
     "quantiles": {
-      "p10": 1260.6653604516694,
-      "p25": 3495.0216803945364,
-      "p50": 6278.676596514086,
-      "p75": 9075.24729011169,
-      "p90": 12767.169380890653
+      "p10": 1370.722926482132,
+      "p25": 3598.657365335777,
+      "p50": 6197.852947756428,
+      "p75": 9085.447896727415,
+      "p90": 12969.35110220873
     },
     "median_by_tier": {
-      "All": 12194.949719320517,
-      "Bronze": 4616.039150841776,
-      "Diamond": 4789.508585560719,
-      "Emerald": 6934.382002045391,
-      "Gold": 8967.478287417174,
-      "Grandmaster": 994.2504106564356,
-      "Master": 2380.9291288179065,
-      "Platinum": 7909.209618856241,
-      "Silver": 8727.99941132549
+      "All": 12065.10309848174,
+      "Bronze": 4671.064421035979,
+      "Diamond": 4736.893070067814,
+      "Emerald": 7013.164874942775,
+      "Gold": 8999.747853077015,
+      "Grandmaster": 968.266698157652,
+      "Master": 2596.0626370923565,
+      "Platinum": 8224.355525125386,
+      "Silver": 8604.837422852375
     }
   }
 }
