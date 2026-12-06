@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:58:19",
+  "generated_at": "2026-12-06T04:34:27",
   "method_note": "Diagnostics are used to audit the hand-designed presence-led meta formula; they do not automatically optimize production weights.",
   "long_term_plan": "patch_buff_nerf_history_based_regression",
   "formula": {
@@ -112,7 +112,7 @@
         },
         "top_quartile_precision": {
           "presence_led_meta_score": 0.5110433713032783,
-          "presence_only": 0.37289962030055085,
+          "presence_only": 0.3729085334331604,
           "shrunk_win_only": 0.7221830044387401,
           "win_rate_only": 0.7208103820168636,
           "persistence_only": 0.623909478225217,
@@ -123,18 +123,18 @@
         "correlation_to_target": {
           "presence_led_meta_score": 0.8913780475197057,
           "presence_only": 0.9695857889868726,
-          "shrunk_win_only": 0.3223266260375407,
-          "win_rate_only": 0.28721424250808253,
+          "shrunk_win_only": 0.32232662603754064,
+          "win_rate_only": 0.28721424250808236,
           "persistence_only": 0.2905584125228436,
-          "legacy_win_centric_score": 0.33928610111637464
+          "legacy_win_centric_score": 0.3392861011163746
         },
         "top_quartile_precision": {
-          "presence_led_meta_score": 0.8595212633229957,
-          "presence_only": 0.9609524828004136,
-          "shrunk_win_only": 0.45289719459594335,
-          "win_rate_only": 0.3827799165864613,
-          "persistence_only": 0.3895804370299077,
-          "legacy_win_centric_score": 0.4296759704844402
+          "presence_led_meta_score": 0.8595194809824261,
+          "presence_only": 0.9609631768438314,
+          "shrunk_win_only": 0.4529061062987916,
+          "win_rate_only": 0.3827888282893095,
+          "persistence_only": 0.38960717213845225,
+          "legacy_win_centric_score": 0.42968488218728834
         }
       }
     }
