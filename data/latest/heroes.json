@@ -126,6 +126,13 @@
     "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/ca48b96dbae6ea7f58ce8a5e73513c8c62b1685bdbf258020fb78bb21a008b5f.png"
   },
   {
+    "hero": "허드슨",
+    "key": "hudson",
+    "role": "Damage",
+    "subrole": "specialist",
+    "portrait": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/d264b22e6ddd205ff85afb6711ad1c1eeaeb812a9f2b0b9a0a54d3df0db9c10e.png"
+  },
+  {
     "hero": "일리아리",
     "key": "illari",
     "role": "Support",
