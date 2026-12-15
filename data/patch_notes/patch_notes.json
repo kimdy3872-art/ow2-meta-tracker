@@ -743,27 +743,26 @@
     "has_hero_updates": true,
     "patch_category": "hero_balance",
     "created_at": "2026-12-09T08:15:37",
-    "updated_at": "2026-12-14T11:16:44"
+    "updated_at": "2026-12-15T17:19:35"
   },
   {
     "id": "patch-2026-12-11",
     "patch_version": "2026-12-11",
-    "title": "Overwatch Retail Patch Notes – December 11, 2026",
+    "title": "오버워치 패치 노트 - 2026년 12월 12일",
     "patch_date": "2026-12-11",
     "source_url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/live/2026/12/#patch-2026-12-11",
-    "summary": "Bug Fix Update · This is a bug fix update. Replay codes from the December 8 patch are still available. · Bug Fixes",
+    "summary": "버그 수정 업데이트 · 버그 수정 업데이트입니다. 12월 9일 패치부터 생성된 리플레이 코드는 계속 이용할 수 있습니다. · 도미나와 시그마가 특정 상황에서 허드슨의 주먹다짐으로 의도된 것보다 더 많은 피해를 받던 문제를 수정했습니다.",
     "summary_items": [
-      "Bug Fix Update",
-      "This is a bug fix update. Replay codes from the December 8 patch are still available.",
-      "Bug Fixes",
-      "Fixed an issue which caused Domina and Sigma to take more damage than intended from Hudson’s Roughouse in some situations.",
-      "Fixed a bug where Roughhouse could end abruptly if used next to walls.",
-      "Fixed an issue with Roughhouse where it unintentionally applied a slow through Orisa's Fortify."
+      "버그 수정 업데이트",
+      "버그 수정 업데이트입니다. 12월 9일 패치부터 생성된 리플레이 코드는 계속 이용할 수 있습니다.",
+      "도미나와 시그마가 특정 상황에서 허드슨의 주먹다짐으로 의도된 것보다 더 많은 피해를 받던 문제를 수정했습니다.",
+      "벽 옆에서 주먹다짐을 사용할 경우, 주먹다짐이 갑자기 종료되던 문제를 수정했습니다.",
+      "주먹다짐이 오리사의 방어 강화와 상호작용해 의도하지 않은 둔화를 부여하던 문제를 수정했습니다."
     ],
     "affected_heroes": [],
     "has_hero_updates": false,
     "patch_category": "general",
     "created_at": "2026-12-12T12:42:36",
-    "updated_at": "2026-12-14T11:16:44"
+    "updated_at": "2026-12-15T17:19:35"
   }
 ]
