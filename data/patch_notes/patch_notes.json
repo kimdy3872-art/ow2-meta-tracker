@@ -743,7 +743,7 @@
     "has_hero_updates": true,
     "patch_category": "hero_balance",
     "created_at": "2026-12-09T08:15:37",
-    "updated_at": "2026-12-17T03:45:16"
+    "updated_at": "2026-12-18T02:59:13"
   },
   {
     "id": "patch-2026-12-11",
@@ -764,5 +764,24 @@
     "patch_category": "general",
     "created_at": "2026-12-12T12:42:36",
     "updated_at": "2026-12-17T03:45:16"
+  },
+  {
+    "id": "patch-2026-12-17",
+    "patch_version": "2026-12-17",
+    "title": "Technical Test Notes – December 17, 2026",
+    "patch_date": "2026-12-17",
+    "source_url": "https://overwatch.blizzard.com/ko-kr/news/patch-notes/live/2026/12/#patch-2026-12-17",
+    "summary": "About this Technical Test · Hello, Heroes! Let’s cut right to the chase: we’d like to get your help testing some technical improvements to Overwatch before the improvements are fully integrated into the game. To do this, we’re introducing the Technical Test client. Please note that the Technical Test client does not have any additional content within it, just improvements to client performance. · To install this technical test, open the Battle.net launcher, then click the Game Version dropdown version and select “Overwatch Technical Test”. Once the download has completed, pressing Play will launch the Technical Test client. To switch back to the main version of the client, go back to the Game Version dropdown and select “Overwatch”.",
+    "summary_items": [
+      "About this Technical Test",
+      "Hello, Heroes! Let’s cut right to the chase: we’d like to get your help testing some technical improvements to Overwatch before the improvements are fully integrated into the game. To do this, we’re introducing the Technical Test client. Please note that the Technical Test client does not have any additional content within it, just improvements to client performance.",
+      "To install this technical test, open the Battle.net launcher, then click the Game Version dropdown version and select “Overwatch Technical Test”. Once the download has completed, pressing Play will launch the Technical Test client. To switch back to the main version of the client, go back to the Game Version dropdown and select “Overwatch”.",
+      "This technical test is focused on introducing new DirectX-11-related updates, which should improve client performance in some situations. This technical test will conclude when Season 6's midseason patch launches. At that point in time, we plan to integrate the improvements from the Technical Test into the main game client. If you encounter any issues with the Technical Test client that you do not experience in the main game client, please let us know via the Bug Reports section of the forums! We may conduct more tests like this in the future as well, so please also be sure to let us know how you find the idea of this test, both positive and negative. Thanks for helping us make a great game!"
+    ],
+    "affected_heroes": [],
+    "has_hero_updates": false,
+    "patch_category": "general",
+    "created_at": "2026-12-18T02:59:13",
+    "updated_at": "2026-12-18T02:59:13"
   }
 ]
